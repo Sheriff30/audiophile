@@ -114,5 +114,11 @@
     "none": "You haven't ordered anything yet.",
     "failed": "Your orders couldn't be loaded. Reload the page to try again.",
     "signOut": "Sign out"
+  },
+  "account": {
+    "title": "Account",
+    "open": "Account of {{name}}",
+    "signUp": "Create account",
+    "signIn": "Sign in"
   }
 }

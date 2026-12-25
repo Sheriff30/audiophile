@@ -2,6 +2,8 @@ import { type FC, useRef, useState } from 'react';
 
 import * as DialogPrimitive from '@radix-ui/react-dialog';
 
+import { Conditional } from '@components/utils';
+
 import { KitLink, useCart } from '@contexts';
 import { useAppTranslation } from '@hooks/shared';
 
@@ -10,6 +12,7 @@ import { AudiophileLogo, CartIcon } from '@assets/icons';
 import { FULL_ROUTES_PATH } from '@routes';
 import { CategoryNav } from '@views/store';
 
+import { AccountMenu } from './AccountMenu';
 import { CartPanel } from './CartPanel';
 import { StoreLinks } from './StoreLinks';
 
@@ -91,14 +94,26 @@ export const StoreHeader: FC<StoreHeaderProps> = ({ look }) => {
           <StoreLinks className="flex gap-8" />
         </nav>
 
-        <button
-          type="button"
-          aria-label={t('cart.open', { count })}
-          onClick={handleCart}
-          className="focus-ring hover:text-brand -m-3 ms-auto cursor-pointer p-3 transition hover:scale-110 active:scale-95 motion-reduce:transform-none"
-        >
-          <CartIcon />
-        </button>
+        <div className="tablet:gap-7 ms-auto flex items-center gap-3">
+          <AccountMenu />
+          <button
+            type="button"
+            aria-label={t('cart.open', { count })}
+            onClick={handleCart}
+            className="focus-ring hover:text-brand relative -m-3 cursor-pointer p-3 transition hover:scale-110 active:scale-95 motion-reduce:transform-none"
+          >
+            <CartIcon />
+            <Conditional.If condition={count > 0}>
+              <span
+                key={count}
+                aria-hidden
+                className="count-in bg-brand text-2xs absolute end-0.5 top-0 flex h-4.5 min-w-4.5 items-center justify-center rounded-full px-1 leading-none font-bold text-black"
+              >
+                {count}
+              </span>
+            </Conditional.If>
+          </button>
+        </div>
       </div>
 
       <CartPanel open={isOpen} onOpenChange={setOpen} style={PANEL_TOP} onPlace={place} />

@@ -45,7 +45,7 @@ export const CartPanel: FC<CartPanelProps> = ({ open, onOpenChange, style, onPla
               className="drop rounded-panel desktop:mt-8 desktop:max-h-[calc(100dvh-var(--panel-top)-4rem)] tablet:w-94.25 tablet:px-8.25 pointer-events-auto mt-6 flex max-h-[calc(100dvh-var(--panel-top)-3rem)] w-full flex-col bg-white px-7 pt-8 pb-7.75"
             >
               <div className="flex items-center justify-between">
-                <DialogPrimitive.Title className="type-h6">{t('cart.title', { count: lines.length })}</DialogPrimitive.Title>
+                <DialogPrimitive.Title className="type-h6">{t('cart.title', { count })}</DialogPrimitive.Title>
                 <Conditional.If condition={count > 0}>
                   <button
                     type="button"
