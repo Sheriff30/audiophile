@@ -2,7 +2,7 @@
 
 A full-stack online shop for headphones, speakers and earphones, in English and Arabic.
 
-**Challenge:** [Audiophile e-commerce website on Frontend Mentor](https://www.frontendmentor.io/challenges/audiophile-ecommerce-website-C8cuSd_wx) · **Live URL:** not deployed yet
+**Challenge:** [Audiophile e-commerce website on Frontend Mentor](https://www.frontendmentor.io/challenges/audiophile-ecommerce-website-C8cuSd_wx) · **Live URL:** https://audiophile-eight-blush.vercel.app
 
 A demo: nothing is charged or shipped.
 
