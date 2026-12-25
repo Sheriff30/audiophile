@@ -1,0 +1,118 @@
+{
+  "newProduct": "New product",
+  "seeProduct": "See product",
+  "shop": "Shop",
+  "goBack": "Go Back",
+  "nav": {
+    "main": "Main",
+    "footer": "Footer",
+    "categories": "Categories",
+    "menu": "Menu",
+    "home": "Audiophile, home",
+    "homeLink": "Home",
+    "headphones": "Headphones",
+    "speakers": "Speakers",
+    "earphones": "Earphones",
+    "skip": "Skip to content"
+  },
+  "hero": {
+    "title": "XX99 Mark II\nHeadphones",
+    "text": "Experience natural, lifelike audio and exceptional build quality made for the passionate music enthusiast."
+  },
+  "zx9": {
+    "title": "ZX9\nSpeaker",
+    "text": "Upgrade to premium speakers that are phenomenally built to deliver truly remarkable sound."
+  },
+  "zx7": {
+    "title": "ZX7 Speaker"
+  },
+  "yx1": {
+    "title": "YX1 Earphones",
+    "picture": "YX1 earphones in their charging case"
+  },
+  "about": {
+    "title": "Bringing you the best audio gear",
+    "text": "Located at the heart of New York City, Audiophile is the premier store for high end headphones, earphones, speakers, and audio accessories. We have a large showroom and luxury demonstration rooms available for you to browse and experience a wide range of our products. Stop by our store to meet some of the fantastic people who make Audiophile the best place to buy your portable audio equipment.",
+    "picture": "A man listening through black headphones"
+  },
+  "footer": {
+    "text": "Audiophile is an all in one stop to fulfill your audio needs. We're a small team of music lovers and sound specialists who are devoted to helping you get the most out of personal audio. Come and visit our demo facility - we’re open 7 days a week.",
+    "copyright": "Copyright 2021. All Rights Reserved",
+    "orders": "My orders",
+    "language": "العربية"
+  },
+  "quantity": {
+    "label": "Quantity of {{name}}",
+    "less": "One less {{name}}",
+    "more": "One more {{name}}"
+  },
+  "cart": {
+    "open_one": "Cart, {{count}} item",
+    "open_other": "Cart, {{count}} items",
+    "title": "Cart ({{count}})",
+    "removeAll": "Remove all",
+    "checkout": "Checkout",
+    "add": "Add to cart",
+    "empty": "Your cart is empty.",
+    "keepLooking": "Keep looking"
+  },
+  "product": {
+    "features": "Features",
+    "inTheBox": "In the box",
+    "others": "You may also like",
+    "picture": "{{name}}, picture {{number}}"
+  },
+  "summary": {
+    "title": "Summary",
+    "total": "Total",
+    "shipping": "Shipping",
+    "vat": "VAT (included)",
+    "grandTotal": "Grand total"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "billing": "Billing details",
+    "shipping": "Shipping info",
+    "payment": "Payment details",
+    "name": "Name",
+    "email": "Email Address",
+    "phone": "Phone Number",
+    "address": "Address",
+    "zip": "ZIP Code",
+    "city": "City",
+    "country": "Country",
+    "method": "Payment Method",
+    "eMoney": "e-Money",
+    "cash": "Cash on Delivery",
+    "number": "e-Money Number",
+    "pin": "e-Money PIN",
+    "cashText": "The ‘Cash on Delivery’ option enables you to pay in cash when our delivery courier arrives at your residence. Just make sure your address is correct so that your order will not be cancelled.",
+    "pay": "Continue & pay",
+    "order": "Continue",
+    "empty": "There's nothing to check out yet.",
+    "failed": "Your order didn't go through. Nothing was charged. Try again in a moment.",
+    "demo": "This is a demo shop: nothing is charged or shipped, and your e-Money number and PIN never leave this page.",
+    "errors": {
+      "required": "Can't be empty",
+      "email": "Wrong format",
+      "phone": "Wrong format",
+      "number": "Must be 9 digits",
+      "pin": "Must be 4 digits"
+    }
+  },
+  "done": {
+    "title": "Thank you\nfor your order",
+    "text": "You will receive an email confirmation shortly.",
+    "more_one": "and {{count}} other item(s)",
+    "more_other": "and {{count}} other item(s)",
+    "less": "View less",
+    "home": "Back to home"
+  },
+  "orders": {
+    "title": "My orders",
+    "number": "Order {{number}}",
+    "none": "You haven't ordered anything yet.",
+    "failed": "Your orders couldn't be loaded. Reload the page to try again.",
+    "signOut": "Sign out"
+  }
+}

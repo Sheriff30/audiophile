@@ -1,0 +1,363 @@
+/*
+ * Audiophile's design tokens, from the Figma file's "Design System" page, laid over the RSK kit's.
+ * #D87D4A orange · #FBAF85 its hover · #101010 ink · #F1F1F1 mist · #FAFAFA canvas · #CFCFCF field line · #CD2C2C error
+ */
+:root,
+.light {
+  --brand: #d87d4a;
+  --brand-light: #fbaf85;
+  --night: #000000;
+  --hero: #191919;
+  --coal: #101010;
+  --mist: #f1f1f1;
+
+  --canvas: #fafafa;
+  --surface: #ffffff;
+  --surface-raised: #ffffff;
+  --surface-sunken: #f1f1f1;
+  --overlay: rgb(0 0 0 / 0.4);
+  --fg: #000000;
+  --fg-muted: rgb(0 0 0 / 0.5);
+  --border: #cfcfcf;
+  --border-strong: #cfcfcf;
+  --danger: #cd2c2c;
+  --accent: #000000;
+  --accent-fg: #ffffff;
+  --accent-hover: #4c4c4c;
+  --ring: #d87d4a;
+  --ink-thickness: 0px;
+}
+
+@theme inline {
+  /* The kit's palette leaves these out; the design is built on them. */
+  --color-white: #ffffff;
+  --color-black: #000000;
+  --color-brand: var(--brand);
+  --color-brand-light: var(--brand-light);
+  --color-night: var(--night);
+  --color-hero: var(--hero);
+  --color-coal: var(--coal);
+  --color-mist: var(--mist);
+}
+
+@theme {
+  --radius-panel: 0.5rem;
+  --breakpoint-tablet: 48rem;
+  --breakpoint-desktop: 70rem;
+  --grid-template-columns-product-tablet: 17.5625rem 1fr;
+  --grid-template-columns-product: 1fr 27.8125rem;
+  --grid-template-columns-features: 39.6875rem 21.875rem;
+  --grid-template-columns-box: 21.25rem 1fr;
+  --ease-glide: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* The column every section sits in: 327, 690 and 1110 pixels on the three designs. */
+@utility store-column {
+  width: min(100% - 3rem, 69.375rem);
+  margin-inline: auto;
+
+  @media (width >= 48rem) {
+    width: min(100% - 4.875rem, 69.375rem);
+  }
+}
+
+/* The design system's text styles: size, weight, line height and tracking together. */
+@utility type-h1 {
+  font: 700 2.25rem/2.5rem var(--font-sans);
+  letter-spacing: 0.0806rem;
+  text-transform: uppercase;
+
+  @media (width >= 48rem) {
+    font-size: 3.5rem;
+    line-height: 3.625rem;
+    letter-spacing: 0.125rem;
+  }
+}
+@utility type-h2 {
+  font: 700 1.75rem/2.375rem var(--font-sans);
+  letter-spacing: 0.0625rem;
+  text-transform: uppercase;
+
+  @media (width >= 48rem) {
+    font-size: 2.5rem;
+    line-height: 2.75rem;
+    letter-spacing: 0.0894rem;
+  }
+}
+/* A product page's name: the tablet's narrow column takes a smaller size than h2. */
+@utility type-title {
+  font: 700 1.75rem/2.375rem var(--font-sans);
+  letter-spacing: 0.0625rem;
+  text-transform: uppercase;
+
+  @media (width >= 48rem) {
+    line-height: 2rem;
+  }
+  @media (width >= 70rem) {
+    font-size: 2.5rem;
+    line-height: 2.75rem;
+    letter-spacing: 0.0894rem;
+  }
+}
+@utility type-overline-sm {
+  @media (48rem <= width < 70rem) {
+    font-size: 0.75rem;
+    line-height: 1rem;
+    letter-spacing: 0.536rem;
+  }
+}
+@utility type-h3 {
+  font: 700 1.5rem/2.25rem var(--font-sans);
+  letter-spacing: 0.0536rem;
+  text-transform: uppercase;
+
+  @media (width >= 48rem) {
+    font-size: 2rem;
+    letter-spacing: 0.0714rem;
+  }
+}
+@utility type-h4 {
+  font: 700 1.75rem/2.375rem var(--font-sans);
+  letter-spacing: 0.125rem;
+  text-transform: uppercase;
+}
+@utility type-h5 {
+  font: 700 1.5rem/2.0625rem var(--font-sans);
+  letter-spacing: 0.1069rem;
+  text-transform: uppercase;
+}
+@utility type-h6 {
+  font: 700 1.125rem/1.5625rem var(--font-sans);
+  letter-spacing: 0.0806rem;
+  text-transform: uppercase;
+}
+/* A category card's name, and a product's on a phone's narrow card. */
+@utility type-card {
+  font: 700 0.9375rem/1.25rem var(--font-sans);
+  letter-spacing: 0.0669rem;
+  text-transform: uppercase;
+
+  @media (width >= 70rem) {
+    font-size: 1.125rem;
+    line-height: 1.5625rem;
+    letter-spacing: 0.0806rem;
+  }
+}
+@utility type-overline {
+  font: 400 0.875rem/1.1875rem var(--font-sans);
+  letter-spacing: 0.625rem;
+  text-transform: uppercase;
+}
+@utility type-subtitle {
+  font: 700 0.8125rem/1.5625rem var(--font-sans);
+  letter-spacing: 0.0581rem;
+  text-transform: uppercase;
+}
+@utility type-nav {
+  font: 700 0.8125rem/1.5625rem var(--font-sans);
+  letter-spacing: 0.125rem;
+  text-transform: uppercase;
+}
+@utility type-button {
+  font: 700 0.8125rem/1.125rem var(--font-sans);
+  letter-spacing: 0.0625rem;
+  text-transform: uppercase;
+}
+@utility type-body {
+  font: 500 0.9375rem/1.5625rem var(--font-sans);
+}
+@utility type-body-strong {
+  font: 700 0.9375rem/1.5625rem var(--font-sans);
+}
+@utility type-label {
+  font: 700 0.75rem/1rem var(--font-sans);
+  letter-spacing: -0.0131rem;
+}
+@utility type-field {
+  font: 700 0.875rem/1.1875rem var(--font-sans);
+  letter-spacing: -0.0156rem;
+}
+
+/* Arabic has no capitals, tracking breaks its joined letters, and its marks need more room above and below. */
+[lang='ar'] [class*='type-'] {
+  letter-spacing: 0;
+}
+[lang='ar'] .type-h1 {
+  font-size: clamp(1.875rem, 5vw, 2.75rem);
+  line-height: 1.45;
+}
+[lang='ar'] :is(.type-h2, .type-h3, .type-title) {
+  font-size: clamp(1.375rem, 4vw, 1.875rem);
+  line-height: 1.5;
+}
+[lang='ar'] :is(.type-h4, .type-h5) {
+  font-size: 1.25rem;
+}
+[lang='ar'] .type-body {
+  line-height: 1.75rem;
+}
+
+/* ---- Motion. Everything rests exactly where the design puts it; only opacity and transform move. ---- */
+
+/* The pace of a product lifting, and of a button or line answering. */
+@utility glide {
+  transition-duration: 700ms;
+  transition-timing-function: var(--ease-glide);
+}
+@utility glide-quick {
+  transition-duration: 300ms;
+  transition-timing-function: var(--ease-glide);
+}
+@utility fade-away {
+  &[data-state='closed'] {
+    animation: fade-out 180ms ease-in forwards;
+  }
+}
+
+/* Waits below the fold, and comes in when `useReveal` marks it seen. */
+@utility reveal {
+  @media (prefers-reduced-motion: no-preference) {
+    opacity: 0;
+    transform: translateY(2.5rem);
+
+    &[data-seen] {
+      opacity: 1;
+      transform: none;
+      transition:
+        opacity 900ms var(--ease-glide) calc(var(--step, 0) * 110ms),
+        transform 900ms var(--ease-glide) calc(var(--step, 0) * 110ms);
+    }
+  }
+}
+/* A picture that settles inside its frame as the frame arrives. */
+@utility settle {
+  @media (prefers-reduced-motion: no-preference) {
+    transform: scale(1.12);
+
+    [data-seen] & {
+      transform: none;
+      transition: transform 1600ms var(--ease-glide);
+    }
+  }
+}
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(1.75rem);
+  }
+}
+/* The hero's lines, one after another, as the page opens. */
+@utility rise-in {
+  animation: rise-in 1000ms var(--ease-glide) calc(250ms + var(--step, 0) * 120ms) backwards;
+
+  @media (prefers-reduced-motion: reduce) {
+    animation: none;
+  }
+}
+@keyframes hero-in {
+  from {
+    opacity: 0;
+    transform: scale(1.08);
+  }
+}
+@utility hero-in {
+  animation: hero-in 1800ms var(--ease-glide) backwards;
+
+  @media (prefers-reduced-motion: reduce) {
+    animation: none;
+  }
+}
+@keyframes page-in {
+  from {
+    opacity: 0;
+  }
+}
+@utility page-in {
+  animation: page-in 450ms ease-out;
+
+  @media (prefers-reduced-motion: reduce) {
+    animation: none;
+  }
+}
+
+/* Sound leaving the speaker: the design's rings, breathing. */
+@keyframes sound-wave {
+  50% {
+    transform: scale(1.06);
+    opacity: 0.55;
+  }
+}
+@utility sound-wave {
+  animation: sound-wave 5s ease-in-out infinite;
+
+  @media (prefers-reduced-motion: reduce) {
+    animation: none;
+  }
+}
+
+/* The cart and the menu, out of the header. */
+@keyframes drop-in {
+  from {
+    opacity: 0;
+    transform: translateY(-1.25rem);
+  }
+}
+@keyframes drop-out {
+  to {
+    opacity: 0;
+    transform: translateY(-0.75rem);
+  }
+}
+@keyframes fade-out {
+  to {
+    opacity: 0;
+  }
+}
+@utility drop {
+  &[data-state='open'] {
+    animation: drop-in 420ms var(--ease-glide);
+  }
+  &[data-state='closed'] {
+    animation: drop-out 180ms ease-in forwards;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    animation: none !important;
+  }
+}
+@utility veil {
+  &[data-state='open'] {
+    animation: page-in 300ms ease-out;
+  }
+  &[data-state='closed'] {
+    animation: fade-out 180ms ease-in forwards;
+  }
+}
+
+/* The order's tick draws itself. */
+@keyframes draw-tick {
+  from {
+    stroke-dashoffset: 34;
+  }
+}
+@utility draw-tick {
+  stroke-dasharray: 34;
+  animation: draw-tick 600ms ease-out 350ms backwards;
+
+  @media (prefers-reduced-motion: reduce) {
+    animation: none;
+  }
+}
+@keyframes count-in {
+  from {
+    opacity: 0;
+    transform: translateY(0.5rem);
+  }
+}
+@utility count-in {
+  animation: count-in 220ms var(--ease-glide);
+
+  @media (prefers-reduced-motion: reduce) {
+    animation: none;
+  }
+}
