@@ -647,18 +647,7 @@ export type Database = {
         Returns: undefined;
       };
       place_order: {
-        Args: {
-          order_id: string;
-          name: string;
-          email: string;
-          phone: string;
-          address: string;
-          zip: string;
-          city: string;
-          country: string;
-          payment: string;
-          items: Json;
-        };
+        Args: { order_id: string; name: string; email: string; phone: string; address: string; zip: string; city: string; country: string; payment: string; items: Json };
         Returns: Json;
       };
       shelf: {
