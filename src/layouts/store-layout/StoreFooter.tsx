@@ -68,6 +68,9 @@ export const StoreFooter: FC = () => {
           </ul>
         </div>
       </div>
+      <p lang="en" dir="ltr" className="type-body-strong px-6 pb-8 text-center text-white/50">
+        Made with love by Sherif Fouad
+      </p>
     </footer>
   );
 };
