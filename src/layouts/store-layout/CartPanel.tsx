@@ -5,11 +5,12 @@ import * as DialogPrimitive from '@radix-ui/react-dialog';
 import { Conditional } from '@components/utils';
 
 import { KitLink, useCart } from '@contexts';
+import { useShelf } from '@hooks/queries';
 import { useAppTranslation, useProductTexts } from '@hooks/shared';
 
 import { findProduct } from '@constants';
 import { FULL_ROUTES_PATH } from '@routes';
-import { formatPrice, QuantityPicker, storeButton } from '@views/store';
+import { formatPrice, QuantityPicker, storeButton, thumbOf } from '@views/store';
 
 type CartPanelProps = {
   open: boolean;
@@ -21,7 +22,9 @@ type CartPanelProps = {
 
 export const CartPanel: FC<CartPanelProps> = ({ open, onOpenChange, style, onPlace }) => {
   const { t } = useAppTranslation('store');
+  const { t: tShop } = useAppTranslation('shop');
   const textsOf = useProductTexts();
+  const { nowOf } = useShelf();
   const { lines, count, totals, setQuantity, clear } = useCart();
 
   useLayoutEffect(() => {
@@ -61,22 +64,34 @@ export const CartPanel: FC<CartPanelProps> = ({ open, onOpenChange, style, onPla
                 <Conditional.If condition={count > 0}>
                   <ul className="-mx-2 my-8 flex min-h-16 flex-col gap-6 overflow-y-auto px-2">
                     {lines.map((line) => (
-                      <li key={line.slug} className="flex items-center gap-4">
-                        <img src={`/assets/cart/image-${line.slug}.jpg`} alt="" width="64" height="64" className="rounded-panel size-16" />
+                      <li key={`${line.slug}-${line.colour}`} className="flex items-center gap-4">
+                        <img
+                          src={thumbOf(line.slug, line.colour)}
+                          alt=""
+                          width="64"
+                          height="64"
+                          className="rounded-panel bg-mist size-16 object-cover"
+                        />
                         <p className="min-w-0 grow">
                           <span className="type-body-strong block">
                             <bdi>{textsOf(line.slug).short}</bdi>
                           </span>
-                          <bdi className="type-body-strong text-fg-muted block text-sm">
-                            {formatPrice(findProduct(line.slug)?.price ?? 0)}
-                          </bdi>
+                          <bdi className="type-body-strong text-fg-muted block text-sm">{formatPrice(nowOf(line.slug).price)}</bdi>
+                          <Conditional.If condition={(findProduct(line.slug)?.colours.length ?? 0) > 1}>
+                            <span className="text-fg-muted block text-xs font-medium">{tShop(`colours.${line.colour}`)}</span>
+                          </Conditional.If>
+                          <Conditional.If condition={(nowOf(line.slug).stockOf(line.colour) ?? line.quantity) < line.quantity}>
+                            <span className="text-danger block text-xs font-bold">
+                              {tShop('stock.only', { count: nowOf(line.slug).stockOf(line.colour) ?? 0 })}
+                            </span>
+                          </Conditional.If>
                         </p>
                         <QuantityPicker
                           size="sm"
                           min={0}
                           value={line.quantity}
                           name={textsOf(line.slug).name}
-                          onChange={(quantity) => setQuantity(line.slug, quantity)}
+                          onChange={(quantity) => setQuantity(line.slug, quantity, line.colour)}
                         />
                       </li>
                     ))}

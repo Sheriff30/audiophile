@@ -6,9 +6,9 @@ import { Conditional } from '@components/utils';
 
 import { cn } from '@utils';
 
-import type { CheckoutForm } from './schema';
+import type { CheckoutForm, CheckoutText } from './schema';
 
-type CheckoutFieldProps = Omit<ComponentProps<'input'>, 'name'> & { name: keyof CheckoutForm; label: string };
+type CheckoutFieldProps = Omit<ComponentProps<'input'>, 'name'> & { name: CheckoutText; label: string };
 
 /** The design's field: its label, and what is wrong with it, on one line above the box. */
 const CheckoutField: FC<CheckoutFieldProps> = ({ name, label, className, ...props }) => {

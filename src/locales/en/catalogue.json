@@ -70,5 +70,260 @@
     ],
     "includes": ["Speaker unit", "Speaker cloth panel", "User manual", "3.5mm 10m audio cable", "10m optical cable"],
     "title": "ZX9\nSpeaker"
+  },
+  "xx80-open-headphones": {
+    "name": "XX80 Open",
+    "title": "XX80\nOpen",
+    "card": "XX80 Open",
+    "short": "XX80",
+    "description": "Open cups let the air, and the music, move freely. Voices stand in front of you instead of inside your head.",
+    "features": [
+      "Behind each driver there is no wall, only a grille. Nothing bounces back, so instruments keep their place and the space around them. The other side of that: people near you hear it too. It is a headphone for a quiet room.",
+      "The cups are turned from solid walnut and finished with oil, so no two pairs match exactly. The pads come off without a tool, and every part can be ordered on its own."
+    ],
+    "includes": ["XX80 headphones", "1.8 m cable", "6.3 mm adapter", "Cotton bag"]
+  },
+  "xx40-headphones": {
+    "name": "XX40 Wireless",
+    "title": "XX40\nWireless",
+    "card": "XX40 Wireless",
+    "short": "XX40",
+    "description": "The one for every day: quiet on the train, thirty-eight hours between charges, and light enough to forget.",
+    "features": [
+      "Eight microphones listen to the world and take it away, and give it back when you put a hand on the cup. Calls stay clear in the wind.",
+      "Ten minutes on the charger is five hours of music. And if it ever runs out, plug in the cable and carry on."
+    ],
+    "includes": ["XX40 headphones", "USB-C cable", "3.5 mm cable"]
+  },
+  "xx21-headphones": {
+    "name": "XX21 Foldable",
+    "title": "XX21\nFoldable",
+    "card": "XX21 Foldable",
+    "short": "XX21",
+    "description": "Folds into a coat pocket and shrugs off a school bag. The first good pair for a lot of people.",
+    "features": [
+      "Steel hinges, rated for a hundred thousand folds, where others use plastic. The pads and the band are sold separately, for the day they wear out.",
+      "A lively sound that suits a noisy street, and a limit for children’s ears that can be set once and forgotten."
+    ],
+    "includes": ["XX21 headphones", "USB-C cable"]
+  },
+  "yx3-earbuds": {
+    "name": "YX3 Earbuds",
+    "title": "YX3\nEarbuds",
+    "card": "YX3 Earbuds",
+    "short": "YX3",
+    "description": "Small, quiet, and at home in the rain. The case fills them up three more times.",
+    "features": [
+      "They sit in the ear without pushing, in four sizes that really are different. A run, a shower of rain and a long call are all one pair’s work.",
+      "Take one out and the music waits. Lose one and the app says where it last was."
+    ],
+    "includes": ["YX3 earbuds", "Charging case", "Pair of tips", "USB-C cable"]
+  },
+  "yx5-monitors": {
+    "name": "YX5 Monitors",
+    "title": "YX5\nMonitors",
+    "card": "YX5 Monitors",
+    "short": "YX5",
+    "description": "What people on a stage wear to hear themselves. Five drivers in a shell the size of a bean.",
+    "features": [
+      "One driver moves the air for the bass; four more share the rest, each doing the little it does best. You hear the pick on the string before the note.",
+      "The shells are poured by hand, and the cable unplugs: when it breaks, and cables do, you change the cable."
+    ],
+    "includes": ["YX5 monitors", "1.4 m cable", "Pair of tips", "Hard case"]
+  },
+  "zx2-portable-speaker": {
+    "name": "ZX2 Portable",
+    "title": "ZX2\nPortable",
+    "card": "ZX2 Portable",
+    "short": "ZX2",
+    "description": "Goes to the beach, floats if it has to, and plays until the next evening.",
+    "features": [
+      "Sound comes out all the way round, so there is no wrong side to sit on. Put two together and they become left and right.",
+      "Sand and salt rinse off under the tap. The strap is real leather, and gets better with every trip."
+    ],
+    "includes": ["ZX2 speaker", "USB-C cable", "Leather strap"]
+  },
+  "zx4-smart-speaker": {
+    "name": "ZX4 Round",
+    "title": "ZX4\nRound",
+    "card": "ZX4 Round",
+    "short": "ZX4",
+    "description": "A calm shape for a shelf that fills the room it is in, and listens to how that room sounds.",
+    "features": [
+      "It plays a short sweep, hears what the walls do to it, and corrects for them. Move it, and it does it again.",
+      "It joins your other speakers over Wi-Fi: one song in the whole house, or a different one behind each door. The microphone has a switch that cuts its wire."
+    ],
+    "includes": ["ZX4 speaker", "Power cable"]
+  },
+  "zx5-bookshelf-speakers": {
+    "name": "ZX5 Bookshelf",
+    "title": "ZX5\nBookshelf",
+    "card": "ZX5 Bookshelf",
+    "short": "ZX5",
+    "description": "A pair for a real shelf in a real room. They ask for an amplifier and a chair, and pay both back.",
+    "features": [
+      "The cabinet is braced inside like a small building, so the box stays silent and only the cones speak. The veneer runs unbroken around the corners.",
+      "They are easy company: any amplifier over thirty watts will do, and they are forgiving about where they stand."
+    ],
+    "includes": ["ZX5 speaker", "Magnetic grilles", "Rubber feet"]
+  },
+  "zx12-floor-speakers": {
+    "name": "ZX12 Floor",
+    "title": "ZX12\nFloor",
+    "card": "ZX12 Floor",
+    "short": "ZX12",
+    "description": "Tall, narrow and very serious. Three woofers each side move the air of a large room without raising their voice.",
+    "features": [
+      "The bass reaches down to where you feel an organ more than hear it, and stops the moment it should. At low volume nothing goes missing.",
+      "Two people and an hour to set up. In Cairo and New York we bring them, place them and tune them with you."
+    ],
+    "includes": ["ZX12 speaker", "Magnetic grilles", "Steel spikes", "White gloves"]
+  },
+  "zx15-subwoofer": {
+    "name": "ZX15 Subwoofer",
+    "title": "ZX15\nSubwoofer",
+    "card": "ZX15 Subwoofer",
+    "short": "ZX15",
+    "description": "The part of the film you feel in the sofa. It does one thing, all the way down.",
+    "features": [
+      "A twelve-inch cone that moves as far as your thumb is long, held by a five-hundred-watt amplifier that knows exactly where it is.",
+      "A phone app sets how it meets your other speakers, so you never point at it and say “that is the subwoofer”."
+    ],
+    "includes": ["ZX15 subwoofer", "Power cable", "3 m RCA cable"]
+  },
+  "zx20-soundbar": {
+    "name": "ZX20 Soundbar",
+    "title": "ZX20\nSoundbar",
+    "card": "ZX20 Soundbar",
+    "short": "ZX20",
+    "description": "One cable to the television, and people on screen stop mumbling.",
+    "features": [
+      "Voices have a speaker of their own in the middle, that can be raised without the rest. Late at night, a press keeps the explosions down and the words up.",
+      "It is as wide as a 55-inch television and lower than its stand. When the film ends it is a very good way to play music."
+    ],
+    "includes": ["ZX20 soundbar", "HDMI cable", "Remote", "Wall mount"]
+  },
+  "tt1-turntable": {
+    "name": "TT1 Turntable",
+    "title": "TT1\nTurntable",
+    "card": "TT1 Turntable",
+    "short": "TT1",
+    "description": "Lift, lower, sit down. A first turntable that you won’t want to replace with a second.",
+    "features": [
+      "The motor hangs on rubber, away from the platter, and turns it with a belt: what you hear is the record, not the machine.",
+      "It comes ready: the cartridge is fitted and set, and there is a preamp inside for speakers that don’t have one. Ten minutes from the box to side A."
+    ],
+    "includes": ["TT1 turntable", "Felt mat", "Dust cover", "RCA cable", "45 adapter"]
+  },
+  "tt5-turntable": {
+    "name": "TT5 Reference",
+    "title": "TT5\nReference",
+    "card": "TT5 Reference",
+    "short": "TT5",
+    "description": "Sixteen kilos of metal, so that a needle finer than a hair can be left alone.",
+    "features": [
+      "The platter spins on a drop of oil and, once it is turning, hardly notices the motor. The arm is one piece of carbon, floating in a cup.",
+      "Each one is measured before it leaves, and the sheet with its own numbers is in the box, signed by whoever built it."
+    ],
+    "includes": ["TT5 turntable", "Record clamp", "Tools", "Its own test sheet"]
+  },
+  "ax1-amplifier": {
+    "name": "AX1 Amplifier",
+    "title": "AX1\nAmplifier",
+    "card": "AX1 Amplifier",
+    "short": "AX1",
+    "description": "The box everything else plugs into. It gets out of the way, and that is the point.",
+    "features": [
+      "A hundred honest watts a side, enough for nearly any speaker, and a volume knob with a weight that feels like something.",
+      "A turntable, a television, a computer: each has its own input, and it remembers how loud you like each one."
+    ],
+    "includes": ["AX1 amplifier", "Remote", "Power cable"]
+  },
+  "ax9-valve-amplifier": {
+    "name": "AX9 Valve",
+    "title": "AX9\nValve",
+    "card": "AX9 Valve",
+    "short": "AX9",
+    "description": "Warm to the hand and to the ear. Four valves that glow while they work.",
+    "features": [
+      "Valves bend sound a little, in a way people have liked for a hundred years. Forty watts of that, wired by hand from point to point.",
+      "They last about five thousand hours, two years of evenings, and change like a light bulb. It sets itself afterwards."
+    ],
+    "includes": ["AX9 amplifier", "KT88 valve", "Protective cage", "Power cable"]
+  },
+  "dx1-dac": {
+    "name": "DX1 Headphone Amp",
+    "title": "DX1\nHeadphone Amp",
+    "card": "DX1 Headphone Amp",
+    "short": "DX1",
+    "description": "Between a computer and a good headphone there should be one of these.",
+    "features": [
+      "Computers are noisy places. This takes the music out of them as numbers, and turns it into sound somewhere quiet.",
+      "A real knob, two sizes of socket, and enough power for the headphones that make a phone sound tired."
+    ],
+    "includes": ["DX1", "USB-C cable", "Power supply"]
+  },
+  "sx1-streamer": {
+    "name": "SX1 Streamer",
+    "title": "SX1\nStreamer",
+    "card": "SX1 Streamer",
+    "short": "SX1",
+    "description": "Every record ever made, on the shelf next to yours.",
+    "features": [
+      "It plays from the services you already pay for, and from the files you ripped in 2009 and never listened to again.",
+      "The screen shows the sleeve and not much else. It gets its updates at night, and has never asked anybody to accept new terms in the middle of a song."
+    ],
+    "includes": ["SX1 streamer", "Remote", "RCA cable", "Power cable"]
+  },
+  "headphone-stand": {
+    "name": "Headphone Stand",
+    "title": "Headphone\nStand",
+    "card": "Headphone Stand",
+    "short": "Headphone Stand",
+    "description": "Somewhere for them to be, when they aren’t on you.",
+    "features": [
+      "Heavy enough at the foot that you can take a pair off with one hand. The rest is as wide as a head, so the band keeps its shape.",
+      "Turned from one piece of wood, with leather where they touch."
+    ],
+    "includes": ["Stand"],
+    "material": "Walnut, steel, leather"
+  },
+  "woven-cable": {
+    "name": "Woven Cable",
+    "title": "Woven\nCable",
+    "card": "Woven Cable",
+    "short": "Woven Cable",
+    "description": "Doesn’t tangle, doesn’t rustle against a shirt, and comes in a colour you can find.",
+    "features": [
+      "Copper inside, cotton outside, and a plug that comes apart with a screwdriver in case you ever have to mend it.",
+      "The leather loop holds it together in a drawer."
+    ],
+    "includes": ["1.5 m cable", "Leather loop"]
+  },
+  "record-brush": {
+    "name": "Record Brush",
+    "title": "Record\nBrush",
+    "card": "Record Brush",
+    "short": "Record Brush",
+    "description": "Two turns before each side. Your records were quieter than you thought.",
+    "features": [
+      "Velvet that lifts the dust out of the groove instead of pushing it along, and a bottle of what we use in the shop.",
+      "The handle is an offcut from the turntables, which is why there are never very many."
+    ],
+    "includes": ["Brush", "200 ml of cleaner", "Cloth"],
+    "material": "Hardwood, velvet"
+  },
+  "travel-case": {
+    "name": "Travel Case",
+    "title": "Travel\nCase",
+    "card": "Travel Case",
+    "short": "Travel Case",
+    "description": "Hard outside, soft inside, and a pocket for the cable you always forget.",
+    "features": [
+      "Holds any of our folding or flat-lying headphones. Rain stays out, and so does the rest of the bag.",
+      "The handle folds flat, and the zip has been opened and closed ten thousand times by a machine that got tired first."
+    ],
+    "includes": ["Case", "Cable pocket"],
+    "material": "Moulded felt"
   }
 }

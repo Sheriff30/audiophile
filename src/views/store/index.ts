@@ -1,8 +1,17 @@
 export { default as AboutSection } from './AboutSection';
 export { default as CategoryNav } from './CategoryNav';
+export * from './ColourPicker';
+export * from './colours';
+export * from './Field';
+export * from './Given';
 export { default as Picture } from './Picture';
+export * from './pictures';
 export { formatPrice } from './price';
+export * from './Price';
+export * from './ProductActions';
 export { default as ProductLink } from './ProductLink';
+export * from './ProductTile';
 export { default as QuantityPicker } from './QuantityPicker';
 export { default as Reveal } from './Reveal';
+export * from './Stars';
 export { storeButton } from './storeButton';

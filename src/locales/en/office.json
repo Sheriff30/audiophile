@@ -1,0 +1,159 @@
+{
+  "title": "Behind the counter",
+  "practice": "This is a practice shop with made-up orders, so you can try everything: send orders, change prices, answer questions. What you do stays in this browser. The people who really work here see the real one in its place.",
+  "restart": "Start over",
+  "failed": "That didn't go through. Reload the page and try again.",
+  "tabs": {
+    "overview": "Overview",
+    "orders": "Orders",
+    "stock": "Stock and prices",
+    "returns": "Returns",
+    "reviews": "Reviews",
+    "questions": "Questions",
+    "coupons": "Coupons"
+  },
+  "overview": {
+    "title": "How it is going",
+    "period": "Period",
+    "days_one": "{{count}} day",
+    "days_other": "{{count}} days",
+    "revenue": "Taken",
+    "orders": "Orders",
+    "average": "Average order",
+    "units": "Things sold",
+    "byDay": "Taken each day",
+    "this": "This period",
+    "last": "The one before",
+    "best": "Sells best",
+    "sold_one": "{{count}} sold",
+    "sold_other": "{{count}} sold",
+    "categories": "By kind",
+    "noBefore": "Nothing to compare with",
+    "up": "up on the period before",
+    "down": "down on the period before"
+  },
+  "waiting": {
+    "title": "Waiting for you",
+    "none": "Nothing. Put a record on.",
+    "orders_one": "order to pack",
+    "orders_other": "orders to pack",
+    "stock_one": "colour gone or nearly gone",
+    "stock_other": "colours gone or nearly gone",
+    "reviews_one": "review to read",
+    "reviews_other": "reviews to read",
+    "questions_one": "question to answer",
+    "questions_other": "questions to answer",
+    "returns_one": "return to settle",
+    "returns_other": "returns to settle"
+  },
+  "orders": {
+    "search": "Number, name or city",
+    "export": "Export",
+    "states": "Where they are",
+    "all": "All",
+    "picked_one": "{{count}} order picked",
+    "picked_other": "{{count}} orders picked",
+    "mixed": "Pick orders at the same stop",
+    "pickAll": "Pick all shown",
+    "pick": "Pick order {{number}}",
+    "next": "Next step",
+    "items_one": "{{count}} item",
+    "items_other": "{{count}} items",
+    "none": "No orders like that.",
+    "more": "Show more ({{count}} left)",
+    "move": {
+      "packed": "Mark packed",
+      "shipped": "Mark sent",
+      "delivered": "Mark delivered",
+      "cancelled": "Cancel it"
+    },
+    "columns": {
+      "number": "Number",
+      "date": "Date",
+      "state": "State",
+      "name": "Name",
+      "email": "E-mail",
+      "city": "City",
+      "country": "Country",
+      "items": "Items",
+      "total": "Total"
+    }
+  },
+  "stock": {
+    "text": "What runs out first is at the top. Type over a number to change it.",
+    "short": "Only what is running out",
+    "still": "Hasn’t sold",
+    "days_one": "{{count}} day left",
+    "days_other": "{{count}} days left",
+    "columns": {
+      "product": "Product",
+      "price": "Price, $",
+      "stock": "On the shelf",
+      "sold": "Sold in 30 days",
+      "lasts": "Lasts",
+      "order": "To order"
+    },
+    "of": "Stock of {{name}}",
+    "priceOf": "Price of {{name}}",
+    "receive": "Receive {{count}}",
+    "enough": "Enough"
+  },
+  "reviews": {
+    "none": "No reviews yet.",
+    "waiting": "Waiting",
+    "shown": "Shown",
+    "hidden": "Hidden",
+    "show": "Show it",
+    "hide": "Hide it"
+  },
+  "questions": {
+    "none": "No questions yet.",
+    "answer": "Your answer",
+    "send": "Post the answer",
+    "edit": "Edit"
+  },
+  "returns": {
+    "none": "Nothing is coming back.",
+    "from": "Order {{number}}, {{name}}.",
+    "asked": "Asked for",
+    "approved": "On its way back",
+    "refunded": "Refunded",
+    "refused": "Refused",
+    "do": {
+      "approved": "Agree",
+      "refused": "Refuse",
+      "refunded": "It arrived, refund {{price}}"
+    }
+  },
+  "coupons": {
+    "columns": {
+      "code": "Code",
+      "worth": "Takes off",
+      "needs": "Needs",
+      "uses": "Used",
+      "state": "State"
+    },
+    "turn": "Turn on or off",
+    "from": "from {{price}}",
+    "anything": "Anything",
+    "on": "On",
+    "off": "Off",
+    "turnOn": "Turn on",
+    "turnOff": "Turn off",
+    "new": "Make a coupon",
+    "kind": "What it does",
+    "kinds": {
+      "percent": "Takes a share off",
+      "amount": "Takes dollars off",
+      "delivery": "Free delivery"
+    },
+    "percent": "Percent",
+    "dollars": "Dollars",
+    "minimum": "From how much, $",
+    "category": "For",
+    "make": "Make it",
+    "badCode": "3 to 20 letters and numbers",
+    "taken": "Already there",
+    "badValue": "1 or more, 90% at most"
+  }
+}

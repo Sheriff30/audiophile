@@ -1,0 +1,571 @@
+{
+  "was": "Before:",
+  "add": "Add",
+  "and": ", ",
+  "yes": "Yes",
+  "no": "No",
+  "isNew": "New",
+  "reduced": "Reduced",
+  "colour": "Colour",
+  "recent": "You looked at these",
+  "required": "Can't be empty",
+  "wrong": "Wrong format",
+  "cancel": "Cancel",
+  "edit": "Edit",
+  "remove": "Remove",
+  "keep": "Save",
+  "notSent": "That didn't go through. Try again in a moment.",
+  "belt": "Belt",
+  "stars": "{{value}} out of 5 stars",
+  "save": "Save {{name}} for later",
+  "saveShort": "Save for later",
+  "savedAlready": "Saved",
+  "comesIn": "Comes in {{colours}}",
+  "colours": {
+    "black": "black",
+    "white": "white",
+    "silver": "silver",
+    "walnut": "walnut",
+    "oak": "oak",
+    "graphite": "graphite",
+    "sand": "sand",
+    "clay": "clay",
+    "navy": "navy",
+    "sage": "sage",
+    "red": "red"
+  },
+  "categories": {
+    "headphones": "Headphones",
+    "earphones": "Earphones",
+    "speakers": "Speakers",
+    "turntables": "Turntables",
+    "electronics": "Amplifiers and more",
+    "accessories": "Accessories"
+  },
+  "also": {
+    "headphones": "headphones headset cans سماعة سماعات راس",
+    "earphones": "earphones earbuds in ear buds سماعات ودن",
+    "speakers": "speaker speakers loudspeaker sound bar soundbar subwoofer مكبر سبيكر",
+    "turntables": "turntable record player vinyl lp بيك اب",
+    "electronics": "amplifier amp dac streamer receiver tube امبليفاير",
+    "accessories": "accessory cable stand case brush كابل"
+  },
+  "traits": {
+    "wireless": "Wireless",
+    "wired": "Wired",
+    "noise-cancelling": "Noise cancelling",
+    "open-back": "Open back",
+    "closed-back": "Closed back",
+    "over-ear": "Over the ear",
+    "on-ear": "On the ear",
+    "in-ear": "In the ear",
+    "foldable": "Folds up",
+    "waterproof": "Waterproof",
+    "portable": "Portable",
+    "multiroom": "Joins other rooms",
+    "pair": "Sold as a pair",
+    "belt-drive": "Belt drive",
+    "phono-input": "Phono input",
+    "valve": "Valves",
+    "headphone-output": "Headphone output"
+  },
+  "specs": {
+    "title": "The numbers",
+    "driver": "Driver",
+    "power": "Power",
+    "impedance": "Impedance",
+    "response": "Frequency range",
+    "speeds": "Speeds",
+    "drive": "Drive",
+    "inputs": "Inputs",
+    "outputs": "Outputs",
+    "connection": "Connection",
+    "battery": "Battery",
+    "length": "Length",
+    "material": "Made of",
+    "weight": "Weight",
+    "traits": "Also"
+  },
+  "filters": {
+    "title": "Filters",
+    "category": "Kind",
+    "price": "Price",
+    "only": "Only",
+    "inStock": "In stock",
+    "reduced": "Reduced",
+    "colour": "Colour",
+    "traits": "What it does",
+    "under": "Under {{price}}",
+    "between": "{{from}} to {{to}}",
+    "over": "{{price}} and up",
+    "remove": "Remove this filter",
+    "clear": "Clear all",
+    "show_one": "Show {{count}} product",
+    "show_other": "Show {{count}} products"
+  },
+  "sort": {
+    "title": "Sort by",
+    "popular": "Most popular",
+    "new": "Newest",
+    "cheap": "Cheapest",
+    "dear": "Most expensive",
+    "rated": "Best reviewed"
+  },
+  "shop": {
+    "title": "Everything we sell",
+    "text": "From a cable to a pair of speakers you need a friend to carry. Narrow it down on the side, or press / and type.",
+    "count_one": "{{count}} product",
+    "count_other": "{{count}} products",
+    "none": "Nothing fits all of that",
+    "guess": "Did you mean",
+    "all": "See everything",
+    "more": "More {{category}}"
+  },
+  "search": {
+    "title": "Search the shop",
+    "placeholder": "A name, a colour, or what it should do",
+    "found": "Found",
+    "recent": "You looked at these",
+    "popular": "Most popular",
+    "none": "Nothing called “{{query}}”.",
+    "all_one": "See the {{count}} result",
+    "all_other": "See all {{count}} results"
+  },
+  "compare": {
+    "title": "Compare",
+    "add": "Compare {{name}}",
+    "short": "Compare",
+    "in": "In your comparison",
+    "remove": "Take {{name}} out",
+    "clear": "Clear",
+    "open": "Compare ({{count}})",
+    "about": "About",
+    "empty": "Press the scales on any product and it lands here, next to up to three others.",
+    "sound": "How each one plays",
+    "soundText": "The dotted line is the recording. Above it a note is played louder, below it softer."
+  },
+  "saved": {
+    "title": "Saved for later",
+    "open": "Saved for later, {{count}}",
+    "here": "Kept in this browser. Sign in to have it everywhere.",
+    "everywhere": "Kept with your account.",
+    "addAll": "Add all to cart",
+    "empty": "Press the heart on anything and it waits for you here."
+  },
+  "stage": {
+    "front": "The whole of it",
+    "close": "Up close",
+    "closeOf": "{{name}}, up close",
+    "views": "Pictures",
+    "turn": "Turn it",
+    "turnName": "Turn {{name}} around",
+    "degrees": "Turned {{degrees}} degrees",
+    "drag": "Drag to turn",
+    "loading": "Getting all sides ready"
+  },
+  "stock": {
+    "asking": "Counting what is left",
+    "gone": "Sold out",
+    "few_one": "Only {{count}} left",
+    "few_other": "Only {{count}} left",
+    "only_one": "Only {{count}} left",
+    "only_other": "Only {{count}} left",
+    "there_one": "In stock, {{count}} ready to go",
+    "there_other": "In stock, {{count}} ready to go",
+    "tellMe": "Tell me when it is back",
+    "waiting": "We will tell you in your account. Stop",
+    "signIn": "Sign in and we will tell you when it is back"
+  },
+  "with": {
+    "title": "Goes with",
+    "text_one": "This one:",
+    "text_other": "These {{count}} together:",
+    "add_one": "Add it to cart",
+    "add_other": "Add all {{count}} to cart"
+  },
+  "reviews": {
+    "title": "Reviews",
+    "failed": "The reviews couldn't be loaded. Reload the page to try again.",
+    "count_one": "{{count}} review",
+    "count_other": "{{count}} reviews",
+    "only": "{{value}} stars, {{count}} reviews",
+    "write": "Write a review",
+    "change": "Change your review",
+    "signIn": "Sign in to write one",
+    "waiting": "Thank you. We read your review before it is shown, as we have no order of yours with this in it.",
+    "samples": "Those marked “Sample” were written for this demonstration shop.",
+    "sample": "Sample",
+    "verified": "Bought it here",
+    "helpful": "Most helpful",
+    "latest": "Latest",
+    "worst": "Lowest first",
+    "helpfulButton": "Helpful",
+    "none": "No one has written about it yet.",
+    "more_one": "Show {{count}} more",
+    "more_other": "Show {{count}} more",
+    "stars": "Your stars",
+    "pickStars": "Pick how many stars",
+    "formTitle": "In a few words",
+    "formBody": "What should someone know before buying it?",
+    "send": "Post it"
+  },
+  "questions": {
+    "title": "Questions",
+    "none": "No one has asked anything yet.",
+    "ask": "Ask the shop",
+    "send": "Send",
+    "sent": "Sent. The answer will be here.",
+    "signIn": "Sign in to ask",
+    "waiting": "Waiting for an answer. Only you can see it until then."
+  },
+  "listen": {
+    "title": "Hear the difference",
+    "text": "The same music through two products. Press one, then the other: only the sound changes, not the place or the loudness.",
+    "recording": "The recording as it is",
+    "through": "Listen through",
+    "hearing": "You are hearing this one",
+    "press": "Press to hear it",
+    "change": "Change {{name}}",
+    "play": "Play",
+    "pause": "Pause",
+    "preparing": "Getting ready. Press to stop",
+    "piece": "Piece",
+    "tracks": {
+      "night": "Night drive",
+      "trio": "Trio",
+      "strings": "Strings"
+    },
+    "graph": "How {{a}} and {{b}} play each note",
+    "low": "Low notes",
+    "high": "High notes",
+    "product": "Product",
+    "characters": {
+      "deep": "Heavy at the bottom: kicks and bass lines come forward.",
+      "warm": "A little warm: fuller low notes, nothing sharp on top.",
+      "even": "Close to the recording all the way up. What you hear is what was played.",
+      "clear": "Lifted at both ends: more thump and more sparkle, with voices a step back.",
+      "bright": "Bright: cymbals, strings and consonants stand out.",
+      "light": "Light at the bottom, as small speakers are: voices first, deep bass left out.",
+      "lowOnly": "Only the lowest notes: it is there to sit under other speakers.",
+      "flat": "Nothing added and nothing taken away."
+    },
+    "note": "An impression, made in your browser from each product’s response curve. Your own headphones or speakers add their own on top, so wear the best you have."
+  },
+  "finder": {
+    "title": "Not sure which?",
+    "invite": "Rather be told? Four questions, and three products with the reasons.",
+    "start": "Find mine",
+    "progress": "Questions",
+    "questions": {
+      "where": "Where will you listen most?",
+      "who": "Who is it for?",
+      "matters": "What matters most?",
+      "budget": "How much do you want to spend?"
+    },
+    "answers": {
+      "out": {
+        "title": "Out and about",
+        "text": "Walking, running, the beach."
+      },
+      "desk": {
+        "title": "At a desk",
+        "text": "Working, or making music."
+      },
+      "room": {
+        "title": "In a room at home",
+        "text": "A sofa, a chair, a record."
+      },
+      "travel": {
+        "title": "On the way",
+        "text": "Trains, planes, the metro."
+      },
+      "alone": {
+        "title": "Just me",
+        "text": "In my ears, no one else’s."
+      },
+      "together": {
+        "title": "Everyone here",
+        "text": "The sound fills the place."
+      },
+      "detail": {
+        "title": "Every detail",
+        "text": "I want to hear what was recorded."
+      },
+      "bass": {
+        "title": "Bass",
+        "text": "I want to feel it."
+      },
+      "quiet": {
+        "title": "Quiet",
+        "text": "The world can wait outside."
+      },
+      "ease": {
+        "title": "No fuss",
+        "text": "No cables, no setting up."
+      },
+      "small": {
+        "title": "Up to $ 250",
+        "text": "Good, and nothing wasted."
+      },
+      "middle": {
+        "title": "Up to $ 900",
+        "text": "Where most people stop looking."
+      },
+      "large": {
+        "title": "Up to $ 3,000",
+        "text": "For years, not for a season."
+      },
+      "any": {
+        "title": "Whatever it takes",
+        "text": "Show me the best fit."
+      }
+    },
+    "found": "These would suit you",
+    "none": "Nothing fits all four",
+    "best": "Fits best",
+    "again": "Start again",
+    "listen": "Hear the first two",
+    "reasons": {
+      "out": "Takes rain, sand and a run",
+      "desk": "Comfortable through a working day",
+      "room": "Fills a room from a fixed place",
+      "travel": "Packs small or shuts the journey out",
+      "alone": "Only you hear it",
+      "together": "Everyone hears it",
+      "detail": "Stays close to the recording",
+      "bass": "Plays the low notes with weight",
+      "quiet": "Keeps the world out",
+      "ease": "Nothing to connect",
+      "budget": "Inside what you want to spend",
+      "value": "Well under what you want to spend",
+      "needsAmp": "Needs an amplifier",
+      "needsWire": "Has a cable",
+      "overBudget": "A little over your budget",
+      "opensOut": "People next to you will hear it"
+    }
+  },
+  "system": {
+    "title": "Build a system",
+    "text": "Pick the parts and we check that they play together: enough power, the right inputs, nothing you don’t need.",
+    "startFrom": "Start from",
+    "ready": {
+      "first": "A first record player",
+      "quiet": "Streaming, no amplifier",
+      "dream": "The big one"
+    },
+    "slots": {
+      "source": {
+        "title": "Source",
+        "text": "Where the music starts."
+      },
+      "amplifier": {
+        "title": "Amplifier",
+        "text": "Gives the speakers their push."
+      },
+      "speakers": {
+        "title": "Speakers",
+        "text": "Where it comes out."
+      },
+      "sub": {
+        "title": "Subwoofer",
+        "text": "The lowest notes, if you want them."
+      }
+    },
+    "nothing": "None",
+    "verdict": "Does it work?",
+    "cables": {
+      "rca": "RCA cable",
+      "phono": "RCA cable and earth wire, into the phono input",
+      "speaker": "Two lengths of speaker wire",
+      "sub": "One subwoofer cable"
+    },
+    "problems": {
+      "noAmplifier": "These speakers have no power of their own. Without an amplifier they stay silent.",
+      "noPhono": "This turntable’s signal is too faint for an ordinary input. It needs one marked “phono”.",
+      "tooLittlePower": "{{name}} ask for more power than this amplifier has. It would run out in the loud parts.",
+      "needlessAmplifier": "These speakers have amplifiers inside. You can leave this one out.",
+      "noSub": "These speakers stop at 44 Hz. A subwoofer would add the octave below, if you miss it."
+    },
+    "put": "Add {{name}}",
+    "takeOut": "Take it out",
+    "whole": "Everything here works together. Plug it in and play.",
+    "unfinished": "Nothing wrong so far. It still needs a source and speakers.",
+    "empty": "Pick a source to begin.",
+    "parts_one": "{{count}} part",
+    "parts_other": "{{count}} parts",
+    "add": "Add the system to cart",
+    "gone": "A part is sold out"
+  },
+  "home": {
+    "shelf": "New on the shelf",
+    "all": "All {{count}} products",
+    "hear": "Every pair of headphones and every speaker we sell plays here, in your browser. Put two of them side by side, change over in the middle of a bar, and trust your ears.",
+    "hearLink": "Start listening",
+    "finder": "Four questions about where and how you listen, and three answers with the reasons.",
+    "system": "Turntable, amplifier, speakers: pick the parts, and we tell you what won’t work before you buy it."
+  },
+  "more": {
+    "title": "More of the shop",
+    "shop": "Shop",
+    "choose": "Choose",
+    "help": "Yours",
+    "links": {
+      "all": "Everything",
+      "turntables": "Turntables",
+      "electronics": "Amplifiers and more",
+      "accessories": "Accessories",
+      "reduced": "Reduced",
+      "finder": "Find the right one",
+      "listen": "Hear the difference",
+      "system": "Build a system",
+      "compare": "Compare",
+      "track": "Track an order",
+      "saved": "Saved for later",
+      "office": "Behind the counter"
+    }
+  },
+  "delivery": {
+    "title": "Delivery",
+    "free": "Free",
+    "standard": {
+      "title": "Standard",
+      "text": "3 to 5 working days"
+    },
+    "express": {
+      "title": "Express",
+      "text": "The next working day"
+    },
+    "collect": {
+      "title": "Collect it",
+      "text": "Ready at the showroom in two hours",
+      "where": "It will be waiting at"
+    }
+  },
+  "wrap": {
+    "add": "Gift wrap it, $ 5",
+    "note": "Note inside"
+  },
+  "coupon": {
+    "title": "Coupon",
+    "use": "Use",
+    "using": "{{code}} is on",
+    "remove": "Remove the coupon",
+    "unknown": "There is no such coupon, or it has ended.",
+    "failed": "It couldn't be checked. Try again in a moment.",
+    "needsMore": "It needs {{price}} of goods in the cart.",
+    "needsCategory": "It is for {{category}}, from {{price}}."
+  },
+  "sums": {
+    "discount": "Coupon",
+    "points": "Points",
+    "wrap": "Gift wrap"
+  },
+  "points": {
+    "title": "Points",
+    "use": "Spend {{points}} points and take {{worth}} off",
+    "have": "You have {{points}}",
+    "worth": "Worth {{worth}} off your next order.",
+    "how": "One for each dollar you spend. A hundred are worth $ 2.",
+    "why": {
+      "order": "Order",
+      "spent": "Spent",
+      "cancelled": "Cancelled order",
+      "review": "Review",
+      "gift": "From the shop"
+    }
+  },
+  "refused": {
+    "stock": "{{name}} in {{colour}} has just sold out, or fewer are left than you want. Nothing was ordered: change the cart and try again.",
+    "price": "A price has changed since you opened this page. The total is now up to date: look it over and send the order again.",
+    "coupon": "The coupon can no longer be used. Remove it and send the order again.",
+    "points": "Your points have changed. Look the total over and send the order again.",
+    "state": "It has gone too far for that: reload the page to see where it is."
+  },
+  "order": {
+    "follow": "Follow order {{number}}",
+    "open": "Open",
+    "print": "Print the invoice",
+    "cancelled": "This order was cancelled. Nothing will be sent, and what was in it is back on the shelf.",
+    "items": "What is in it",
+    "collectAt": "Collect at",
+    "sentTo": "Sent to",
+    "again": "Order it again",
+    "cancel": "Cancel the order",
+    "sure": "Yes, cancel it",
+    "journey": "Where it is",
+    "states": {
+      "placed": "Received",
+      "packed": "Packed",
+      "shipped": "On its way",
+      "ready": "Ready to collect",
+      "delivered": "Delivered",
+      "cancelled": "Cancelled"
+    },
+    "next": {
+      "placed": "",
+      "packed": "Next",
+      "shipped": "After that",
+      "delivered": "Last"
+    }
+  },
+  "returns": {
+    "ask": "Send it back",
+    "title": "Send back",
+    "reason": "Why?",
+    "quantity": "How many?",
+    "note": "Anything we should know?",
+    "send": "Ask to send it back",
+    "reasons": {
+      "sound": "Not the sound I wanted",
+      "fit": "Doesn’t fit or suit",
+      "faulty": "Something is wrong with it",
+      "wrong": "Not what I ordered",
+      "other": "Another reason"
+    },
+    "state": {
+      "asked": "Return asked for",
+      "approved": "Return agreed: send it to us",
+      "refused": "Return refused",
+      "refunded": "Returned and refunded"
+    }
+  },
+  "track": {
+    "title": "Track an order",
+    "text": "For an order without an account. The number is on your confirmation.",
+    "number": "Order number",
+    "email": "E-mail it was placed with",
+    "find": "Find it",
+    "none": "No order has that number and that e-mail."
+  },
+  "account": {
+    "title": "My account",
+    "orders_one": "{{count}} order",
+    "orders_other": "{{count}} orders",
+    "saved_one": "{{count}} saved for later",
+    "saved_other": "{{count}} saved for later"
+  },
+  "alerts": {
+    "title": "Waiting to come back",
+    "none": "When something you want is sold out, ask on its page to be told. It will show here.",
+    "back": "It is back",
+    "waiting": "Not yet",
+    "backCount_one": "{{count}} thing you asked about is back",
+    "backCount_other": "{{count}} things you asked about are back"
+  },
+  "addresses": {
+    "title": "Addresses",
+    "add": "Add an address",
+    "none": "Keep an address here and the checkout fills itself in.",
+    "pick": "Use a saved address",
+    "another": "Another address",
+    "fields": {
+      "label": "Call it",
+      "name": "Name",
+      "phone": "Phone Number",
+      "address": "Address",
+      "zip": "ZIP Code",
+      "city": "City",
+      "country": "Country"
+    }
+  }
+}

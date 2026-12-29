@@ -1,13 +1,43 @@
 import type { CSSProperties } from 'react';
 
-import { useAppTranslation } from '@hooks/shared';
+import { CurvePlot } from '@components/plot';
 
-import { AboutSection, CategoryNav, Picture, ProductLink, Reveal } from '@views/store';
+import { KitLink } from '@contexts';
+import { useAppTranslation, useProductTexts } from '@hooks/shared';
+
+import { findProduct, PRODUCTS } from '@constants';
+import { FULL_ROUTES_PATH } from '@routes';
+import { AboutSection, CategoryNav, Picture, pictureOf, ProductLink, ProductTile, Reveal, storeButton } from '@views/store';
+
+/** New or loved, and none of the six above it. */
+const SHELF = (
+  [
+    'tt1-turntable',
+    'xx80-open-headphones',
+    'zx5-bookshelf-speakers',
+    'zx2-portable-speaker',
+    'ax9-valve-amplifier',
+    'xx40-headphones',
+    'zx12-floor-speakers',
+    'yx3-earbuds',
+  ] as const
+).flatMap((slug) => findProduct(slug) ?? []);
+const HEARD = [
+  { slug: 'yx3-earbuds', color: 'var(--line-white)' },
+  { slug: 'zx2-portable-speaker', color: 'var(--line-sky)' },
+  { slug: 'xx80-open-headphones', color: 'var(--brand)' },
+] as const;
+const WAYS = [
+  { key: 'finder', href: FULL_ROUTES_PATH.STORE.FINDER, pictures: ['xx40-headphones', 'zx4-smart-speaker'] },
+  { key: 'system', href: FULL_ROUTES_PATH.STORE.SYSTEM, pictures: ['tt5-turntable', 'ax1-amplifier'] },
+] as const;
 
 const step = (value: number) => ({ '--step': value }) as CSSProperties;
 
 function HomePage() {
   const { t } = useAppTranslation('store');
+  const { t: tShop } = useAppTranslation('shop');
+  const textsOf = useProductTexts();
 
   return (
     <>
@@ -80,6 +110,81 @@ function HomePage() {
             <ProductLink slug="yx1-earphones" tone="outline" className="desktop:ms-24 tablet:ms-10.5 ms-6.25" />
           </Reveal>
         </div>
+      </div>
+
+      <div className="store-column tablet:mt-24 desktop:mt-42 mt-30">
+        <div className="flex flex-wrap items-end justify-between gap-6">
+          <h2 className="type-h2 max-w-160">{tShop('home.shelf')}</h2>
+          <KitLink
+            href={FULL_ROUTES_PATH.STORE.SHOP}
+            className="type-button focus-ring hover:text-brand underline underline-offset-6 transition-colors"
+          >
+            {tShop('home.all', { count: PRODUCTS.length })}
+          </KitLink>
+        </div>
+        <ul className="desktop:grid-cols-4 phone:grid-cols-2 mt-10 grid gap-x-6 gap-y-12">
+          {SHELF.map((product, index) => (
+            <li key={product.slug}>
+              <Reveal step={index % 4} className="h-full">
+                <ProductTile product={product} />
+              </Reveal>
+            </li>
+          ))}
+        </ul>
+      </div>
+
+      <section aria-labelledby="hear-title" className="bg-night tablet:mt-24 desktop:mt-42 mt-30 overflow-hidden text-white">
+        <div className="store-column desktop:grid-cols-[1fr_1.2fr] desktop:gap-24 desktop:py-28 grid items-center gap-12 py-16">
+          <Reveal>
+            <h2 id="hear-title" className="type-h2">
+              {tShop('listen.title')}
+            </h2>
+            <p className="type-body mt-6 max-w-md text-white/70">{tShop('home.hear')}</p>
+            <KitLink href={FULL_ROUTES_PATH.STORE.LISTEN} className={storeButton({ className: 'mt-9' })}>
+              {tShop('home.hearLink')}
+            </KitLink>
+          </Reveal>
+          <Reveal step={1}>
+            <CurvePlot
+              lines={HEARD.map(({ slug, color }) => ({ id: slug, color, name: textsOf(slug).name, curve: findProduct(slug)?.curve ?? [] }))}
+              label={tShop('compare.sound')}
+            />
+            <ul className="mt-6 flex flex-wrap gap-x-8 gap-y-2">
+              {HEARD.map(({ slug, color }) => (
+                <li key={slug} className="type-label flex items-center gap-2.5">
+                  <span aria-hidden className="h-1 w-6 rounded-full" style={{ backgroundColor: color }} />
+                  <bdi>{textsOf(slug).card}</bdi>
+                </li>
+              ))}
+            </ul>
+          </Reveal>
+        </div>
+      </section>
+
+      <div className="store-column tablet:mt-24 desktop:mt-42 tablet:grid-cols-2 desktop:gap-7.5 mt-30 grid gap-6">
+        {WAYS.map(({ key, href, pictures }, index) => (
+          <Reveal key={key} step={index}>
+            <KitLink href={href} className="group bg-mist rounded-panel focus-ring block h-full overflow-hidden">
+              <span className="grid grid-cols-2">
+                {pictures.map((slug) => (
+                  <img
+                    key={slug}
+                    src={pictureOf(slug)}
+                    alt=""
+                    width="800"
+                    height="830"
+                    loading="lazy"
+                    className="glide aspect-square w-full object-cover transition-transform group-hover:scale-104 motion-reduce:transform-none"
+                  />
+                ))}
+              </span>
+              <span className="tablet:p-10 relative block bg-white p-7 ring-1 ring-black/6">
+                <span className="type-h5 group-hover:text-brand block transition-colors">{tShop(`${key}.title`)}</span>
+                <span className="type-body text-fg-muted mt-3 block">{tShop(`home.${key}`)}</span>
+              </span>
+            </KitLink>
+          </Reveal>
+        ))}
       </div>
 
       <AboutSection className="tablet:my-24 desktop:my-50 my-30" />

@@ -7,6 +7,7 @@ import { useAppTranslation } from '@hooks/shared';
 import { AudiophileLogo, FacebookIcon, InstagramIcon, TwitterIcon } from '@assets/icons';
 import { FULL_ROUTES_PATH } from '@routes';
 
+import { MoreLinks } from './MoreLinks';
 import { StoreLinks } from './StoreLinks';
 
 const SOCIAL = [
@@ -24,7 +25,7 @@ export const StoreFooter: FC = () => {
   const handleLanguage = () => setLanguage(currentLanguage === 'ar' ? 'en' : 'ar');
 
   return (
-    <footer className="bg-coal text-white">
+    <footer className="bg-coal text-white print:hidden">
       <div className="store-column before:bg-brand tablet:items-start tablet:before:start-0 tablet:before:left-auto tablet:before:translate-x-0 tablet:pt-15 tablet:pb-11.5 desktop:pt-18.75 desktop:pb-12 relative flex flex-col items-center pt-13 pb-9.5 text-center before:absolute before:top-0 before:left-1/2 before:h-1 before:w-25.25 before:-translate-x-1/2">
         <div className="tablet:items-start desktop:flex-row desktop:justify-between tablet:gap-8 flex w-full flex-col items-center gap-12">
           <KitLink href={FULL_ROUTES_PATH.HOME.INDEX} aria-label={t('nav.home')} className="focus-ring">
@@ -67,6 +68,9 @@ export const StoreFooter: FC = () => {
             </li>
           </ul>
         </div>
+      </div>
+      <div className="store-column mb-12 border-t border-white/12 pt-10">
+        <MoreLinks />
       </div>
       <p lang="en" dir="ltr" className="type-body-strong px-6 pb-8 text-center text-white/50">
         Made with love by Sherif Fouad

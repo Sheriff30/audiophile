@@ -4,6 +4,7 @@ import * as DialogPrimitive from '@radix-ui/react-dialog';
 
 import { Conditional } from '@components/utils';
 
+import { KitLink } from '@contexts';
 import { useAppTranslation } from '@hooks/shared';
 
 import type { CartLine } from '@app-types';
@@ -16,12 +17,15 @@ import OrderLine from './OrderLine';
 
 type OrderDialogProps = {
   /** What was bought and what the database charged; null until the order is placed. */
-  order: { lines: CartLine[]; total: number } | null;
+  order: { lines: CartLine[]; total: number; number: number } | null;
+  /** Where the order can be followed. */
+  href: string;
   onHome: () => void;
 };
 
-const OrderDialog: FC<OrderDialogProps> = ({ order, onHome }) => {
+const OrderDialog: FC<OrderDialogProps> = ({ order, href, onHome }) => {
   const { t } = useAppTranslation('store');
+  const { t: tShop } = useAppTranslation('shop');
 
   const [isLong, setIsLong] = useState(false);
 
@@ -48,7 +52,7 @@ const OrderDialog: FC<OrderDialogProps> = ({ order, onHome }) => {
               <div className="bg-mist p-6">
                 <ul className="flex flex-col gap-4">
                   {lines.slice(0, isLong ? undefined : 1).map((line) => (
-                    <OrderLine key={line.slug} line={line} size="sm" />
+                    <OrderLine key={`${line.slug}-${line.colour}`} line={line} size="sm" />
                   ))}
                 </ul>
                 <Conditional.If condition={others > 0}>
@@ -76,6 +80,9 @@ const OrderDialog: FC<OrderDialogProps> = ({ order, onHome }) => {
             <button type="button" onClick={onHome} className={storeButton({ className: 'tablet:mt-11.5 mt-5.75 w-full' })}>
               {t('done.home')}
             </button>
+            <KitLink href={href} className="type-button focus-ring hover:text-brand mt-5 block text-center transition-colors">
+              {tShop('order.follow', { number: order?.number })}
+            </KitLink>
           </DialogPrimitive.Content>
         </DialogPrimitive.Overlay>
       </DialogPrimitive.Portal>

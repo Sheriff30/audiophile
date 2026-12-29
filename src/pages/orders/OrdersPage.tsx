@@ -13,11 +13,12 @@ import { formatPrice, storeButton } from '@views/store';
 /** What the signed-in buyer has ordered, newest first. */
 function OrdersPage() {
   const { t } = useAppTranslation('store');
+  const { t: tShop } = useAppTranslation('shop');
   const { signOut } = useAuth();
   const { toDate } = useDate();
   const { data: orders, isPending, isError } = useMyOrdersQuery();
 
-  const handleSignOut = () => void signOut();
+  const handleSignOut = () => signOut();
 
   return (
     <div className="store-column py-16">
@@ -53,20 +54,35 @@ function OrdersPage() {
         {orders?.map((order) => (
           <li key={order.id} className="rounded-panel flex flex-col gap-6 bg-white p-8">
             <div className="flex flex-wrap items-baseline justify-between gap-2">
-              <h2 className="type-h6">{t('orders.number', { number: order.number })}</h2>
+              <h2 className="type-h6">
+                <KitLink
+                  href={`${FULL_ROUTES_PATH.STORE.ORDERS}/${order.number}`}
+                  className="focus-ring hover:text-brand transition-colors"
+                >
+                  {t('orders.number', { number: order.number })}
+                </KitLink>
+              </h2>
               <time dateTime={order.createdAt} className="type-body text-fg-muted">
                 {toDate(order.createdAt)}
               </time>
             </div>
+            <p className="type-label text-brand -mt-3">{tShop(`order.states.${order.state}`)}</p>
             <ul className="flex grow flex-col gap-4">
               {order.items.map((item) => (
-                <OrderLine key={item.slug} line={item} price={item.price} size="sm" />
+                <OrderLine key={`${item.slug}-${item.colour}`} line={item} price={item.price} size="sm" />
               ))}
             </ul>
             <p className="flex items-center justify-between border-t border-black/8 pt-6">
               <span className="type-body text-fg-muted uppercase">{t('summary.grandTotal')}</span>
               <bdi className="type-h6 text-brand tracking-normal">{formatPrice(order.total)}</bdi>
             </p>
+            <KitLink
+              href={`${FULL_ROUTES_PATH.STORE.ORDERS}/${order.number}`}
+              className={storeButton({ tone: 'outline', className: 'w-full' })}
+              aria-label={tShop('order.follow', { number: order.number })}
+            >
+              {tShop('order.open')}
+            </KitLink>
           </li>
         ))}
       </ul>

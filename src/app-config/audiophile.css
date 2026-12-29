@@ -10,6 +10,34 @@
   --hero: #191919;
   --coal: #101010;
   --mist: #f1f1f1;
+  /* The design's grey and orange are too faint for small text of its own: these are for what came after it. */
+  --quiet: rgb(0 0 0 / 0.64);
+  --rust: #a34d1f;
+  --rust-ink: #8a4419;
+  --leaf: #2f6f3c;
+  --leaf-ink: #24582f;
+  --leaf-soft: #dff0e2;
+  --mint: #7fc28d;
+  --ruby-ink: #9c1f1f;
+  /* What the products are painted and made of. */
+  --swatch-black: #1b1b1d;
+  --swatch-white: #f4f3f0;
+  --swatch-silver: #c3c5c8;
+  --swatch-walnut: #6b4128;
+  --swatch-oak: #c69c68;
+  --swatch-graphite: #4b4e53;
+  --swatch-sand: #d3c3a4;
+  --swatch-clay: #c4633c;
+  --swatch-navy: #24365a;
+  --swatch-sage: #8fa38a;
+  --swatch-red: #a81f24;
+  /* The lines of up to four products on one graph. */
+  --line-1: #d87d4a;
+  --line-2: #101010;
+  --line-3: #4f7f9f;
+  --line-4: #8a9a5b;
+  --line-white: #ffffff;
+  --line-sky: #7fa8c4;
 
   --canvas: #fafafa;
   --surface: #ffffff;
@@ -38,10 +66,19 @@
   --color-hero: var(--hero);
   --color-coal: var(--coal);
   --color-mist: var(--mist);
+  --color-quiet: var(--quiet);
+  --color-rust: var(--rust);
+  --color-rust-ink: var(--rust-ink);
+  --color-leaf: var(--leaf);
+  --color-leaf-ink: var(--leaf-ink);
+  --color-leaf-soft: var(--leaf-soft);
+  --color-mint: var(--mint);
+  --color-ruby-ink: var(--ruby-ink);
 }
 
 @theme {
   --radius-panel: 0.5rem;
+  --breakpoint-phone: 26rem;
   --breakpoint-tablet: 48rem;
   --breakpoint-desktop: 70rem;
   --grid-template-columns-product-tablet: 17.5625rem 1fr;

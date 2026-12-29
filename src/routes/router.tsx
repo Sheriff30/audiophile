@@ -14,6 +14,16 @@ const LoginPage = lazy(() => import('@pages/auth/LoginPage'));
 const CategoryPage = lazy(() => import('@pages/category/CategoryPage'));
 const ProductPage = lazy(() => import('@pages/product/ProductPage'));
 const CheckoutPage = lazy(() => import('@pages/checkout/CheckoutPage'));
+const ShopPage = lazy(() => import('@pages/shop/ShopPage'));
+const ComparePage = lazy(() => import('@pages/shop/ComparePage'));
+const SavedPage = lazy(() => import('@pages/shop/SavedPage'));
+const FinderPage = lazy(() => import('@pages/finder/FinderPage'));
+const SystemPage = lazy(() => import('@pages/system/SystemPage'));
+const ListenPage = lazy(() => import('@pages/listen/ListenPage'));
+const TrackPage = lazy(() => import('@pages/orders/TrackPage'));
+const OrderPage = lazy(() => import('@pages/orders/OrderPage'));
+const AccountPage = lazy(() => import('@pages/account/AccountPage'));
+const OfficePage = lazy(() => import('@pages/office/OfficePage'));
 const OrdersPage = lazy(() => import('@pages/orders/OrdersPage'));
 const ResetPasswordPage = lazy(() => import('@pages/auth/ResetPasswordPage'));
 const SignUpPage = lazy(() => import('@pages/auth/SignUpPage'));
@@ -36,8 +46,25 @@ export const router = createBrowserRouter([
       { path: `${FULL_ROUTES_PATH.STORE.CATEGORY}/:category`, element: <CategoryPage /> },
       { path: `${FULL_ROUTES_PATH.STORE.PRODUCT}/:slug`, element: <ProductPage /> },
       { path: FULL_ROUTES_PATH.STORE.CHECKOUT, element: <CheckoutPage /> },
-      // A buyer's own orders, once signed in.
-      { element: <AuthGuard />, children: [{ path: FULL_ROUTES_PATH.STORE.ORDERS, element: <OrdersPage /> }, ...appBlockRoutes] },
+      { path: FULL_ROUTES_PATH.STORE.SHOP, element: <ShopPage /> },
+      { path: FULL_ROUTES_PATH.STORE.COMPARE, element: <ComparePage /> },
+      { path: FULL_ROUTES_PATH.STORE.SAVED, element: <SavedPage /> },
+      { path: FULL_ROUTES_PATH.STORE.FINDER, element: <FinderPage /> },
+      { path: FULL_ROUTES_PATH.STORE.SYSTEM, element: <SystemPage /> },
+      { path: FULL_ROUTES_PATH.STORE.LISTEN, element: <ListenPage /> },
+      { path: FULL_ROUTES_PATH.STORE.TRACK, element: <TrackPage /> },
+      // Open to everyone: a visitor gets a practice copy of the shop to run, staff the real one.
+      { path: FULL_ROUTES_PATH.STORE.OFFICE, element: <OfficePage /> },
+      // What a buyer keeps here, once signed in.
+      {
+        element: <AuthGuard />,
+        children: [
+          { path: FULL_ROUTES_PATH.STORE.ORDERS, element: <OrdersPage /> },
+          { path: `${FULL_ROUTES_PATH.STORE.ORDERS}/:number`, element: <OrderPage /> },
+          { path: FULL_ROUTES_PATH.STORE.ACCOUNT, element: <AccountPage /> },
+          ...appBlockRoutes,
+        ],
+      },
     ],
   },
 
